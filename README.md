@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://github.com/gr-0x076">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=false&vCenter=true&width=550&lines=CS+%40+Scaler+School+of+Technology+%7C+BS+%40+IIT+Madras;Contributing+to+SciPy+%26+statsmodels;Learning+by+building+and+debugging" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=false&vCenter=true&width=550&lines=CS+%40+Scaler+School+of+Technology+%7C+BS+%40+IIT+Madras;Contributing+to+SciPy%2C+statsmodels+%26+seaborn;Learning+by+building+and+debugging" alt="Typing SVG" />
 </a>
 
 ---
@@ -18,7 +18,8 @@ I document what I learn from each bug fix, numerical problem, and maintainer rev
 | :--- | :---: | :--- | :--- | :---: |
 | **[`scipy/scipy`](https://github.com/scipy/scipy)** | [#26674](https://github.com/scipy/scipy/pull/26674) | `ndimage` C Macro (`NI_FILTER_GOTO`) | Fixed offset calculation that caused out-of-bounds filter reads | `MERGED` ✅ |
 | **[`scipy/scipy`](https://github.com/scipy/scipy)** | [#26540](https://github.com/scipy/scipy/pull/26540) | `spatial.distance` (`mahalanobis`) | Added matrix shape checks to prevent C buffer over-reads | `MERGED` ✅ |
-| **[`statsmodels`](https://github.com/statsmodels/statsmodels)** | [#10704](https://github.com/statsmodels/statsmodels/pull/10704) | `stats.gof` (`powerdiscrepancy`) | Used `scipy.special.xlogy` to prevent zero counts producing `NaN` | `IN REVIEW` 🚀 |
+| **[`statsmodels`](https://github.com/statsmodels/statsmodels)** | [#10704](https://github.com/statsmodels/statsmodels/pull/10704) | `stats.gof` (`powerdiscrepancy`) | Used `scipy.special.xlogy` to prevent zero counts producing `NaN` | `MERGED` ✅ |
+| **[`mwaskom/seaborn`](https://github.com/mwaskom/seaborn)** | [#4040](https://github.com/mwaskom/seaborn/pull/4040) | `_base` (`comp_data`) | Fixed phantom point plotting caused by duplicate index alignment | `IN REVIEW` 🚀 |
 
 ---
 
