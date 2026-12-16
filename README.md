@@ -16,6 +16,7 @@ I document what I learn from each bug fix, numerical problem, and maintainer rev
 
 | Repository | PR | Subsystem | What I Fixed | Status |
 | :--- | :---: | :--- | :--- | :---: |
+| **[`arviz-devs/preliz`](https://github.com/arviz-devs/preliz)** | [#742](https://github.com/arviz-devs/preliz/pull/742) | `distributions` (`MvNormal.plot_interactive`) | Added PD-preserving covariance (`cov`) and precision (`tau`) sliders | `DRAFT` 🛠️ |
 | **[`scipy/scipy`](https://github.com/scipy/scipy)** | [#26868](https://github.com/scipy/scipy/pull/26868) | `stats` (`stats.pmean`) | Prevent intermediate overflow/underflow by factoring out extrema scale factor | `IN REVIEW` 🚀 |
 | **[`scipy/scipy`](https://github.com/scipy/scipy)** | [#26674](https://github.com/scipy/scipy/pull/26674) | `ndimage` C Macro (`NI_FILTER_GOTO`) | Fixed offset calculation that caused out-of-bounds filter reads | `MERGED` ✅ |
 | **[`scipy/scipy`](https://github.com/scipy/scipy)** | [#26540](https://github.com/scipy/scipy/pull/26540) | `spatial.distance` (`mahalanobis`) | Added matrix shape checks to prevent C buffer over-reads | `MERGED` ✅ |
