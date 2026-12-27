@@ -35,7 +35,7 @@ Projects I've built to explore backend development, ML concepts, and practical s
 | **[IncidentLens](https://github.com/gr-0x076/incidentlens)** | Python · FastAPI · Hindsight · Groq | Explores using agent memory to recall past post-mortems for incident triage. |
 | **[Pulse Incident Engine](https://github.com/gr-0x076/pulse-incident-engine)** | Node.js · Express · React · Socket.IO | A real-time incident dashboard with state transitions and alert deduplication. |
 | **[ContextMesh](https://github.com/gr-0x076/multimodal_rag)** | Python · ChromaDB · Groq | A multimodal RAG project for retrieving evidence across video, audio, PDFs, and images. |
-| **[Cassava Leaf Disease](https://github.com/gr-0x076/cassava-leaf-disease)** | Python · PyTorch · ConvNeXt-Tiny | End-to-end vision pipeline (21.4K images); raised test accuracy 73.3% → 89.5% via progressive resizing, label smoothing, `bf16` AMP & 4× TTA. |
+| **[Cassava Leaf Disease](https://github.com/gr-0x076/cassava-leaf-disease)** | Python · PyTorch · ConvNeXt-Tiny | End-to-end vision pipeline (21.4K images); **0.8875 Kaggle Private LB** (0.8855 Public; 89.5% local w/ 4× TTA) via progressive resizing, label smoothing & `bf16` AMP. |
 
 ---
 
