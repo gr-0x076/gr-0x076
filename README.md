@@ -1,54 +1,70 @@
-# Mohith GR
+# Hi, I'm Mohith
 
-[![Work Journal](https://img.shields.io/badge/Work_Journal-161b22?style=for-the-badge&logo=github&logoColor=58a6ff)](https://github.com/gr-0x076/work-journal)&nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0a66c2)](https://www.linkedin.com/in/mohith-gr-b25a6a34b/)&nbsp;&nbsp;&nbsp;[![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=ea4335)](mailto:grmohith06@gmail.com)
+[![Work Journal](https://img.shields.io/badge/Work_Journal-161b22?style=flat-square&logo=github&logoColor=c9d1d9)](https://github.com/gr-0x076/work-journal)&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=c9d1d9)](https://www.linkedin.com/in/mohith-gr-b25a6a34b/)&nbsp;&nbsp;[![Email](https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=c9d1d9)](mailto:grmohith06@gmail.com)
 
 <br/>
 
 <a href="https://github.com/gr-0x076">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=false&vCenter=true&width=580&lines=CS+%40+Scaler+School+of+Technology+%7C+BS+%40+IIT+Madras;Contributing+to+SciPy%2C+Matplotlib+%26+statsmodels;Learning+by+building+and+debugging" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=58A6FF&center=false&vCenter=true&width=580&lines=CS+student+%40+Scaler+School+of+Technology+%7C+BS+%40+IIT+Madras;Contributing+to+SciPy%2C+Matplotlib+%26+statsmodels;Learning+ML%2C+systems%2C+and+open+source+by+building" alt="Typing SVG" />
 </a>
+
+I'm an undergraduate student learning machine learning, Python/C internals, and software engineering — mostly by reading real codebases, debugging issues, and keeping honest notes in my [**Work Journal**](https://github.com/gr-0x076/work-journal).
 
 ---
 
 ### Open-Source Contributions
 
-I document what I learn from each bug fix, numerical problem, and maintainer review in my [**Work Journal**](https://github.com/gr-0x076/work-journal).
+A few fixes and investigations I've worked on with maintainers (notes and writeups in [`work-journal`](https://github.com/gr-0x076/work-journal)):
 
-| Repository | PR | Subsystem | What I Fixed | Status |
+| Repository | PR | Area | Summary | Status |
 | :--- | :---: | :--- | :--- | :---: |
-| **[`matplotlib/matplotlib`](https://github.com/matplotlib/matplotlib)** | [#32900](https://github.com/matplotlib/matplotlib/pull/32900) | `scale` / `ticker` (`LogitScale`, `LogitLocator`) | Clamped logit autoscale limits strictly below `1.0` via `nextafter` to prevent `OverflowError` | `IN REVIEW` 🚀 |
-| **[`arviz-devs/preliz`](https://github.com/arviz-devs/preliz)** | [#742](https://github.com/arviz-devs/preliz/pull/742) | `distributions` (`MvNormal.plot_interactive`) | Explored PD-preserving covariance (`cov`) and precision (`tau`) sliders | `CLOSED` |
-| **[`scipy/scipy`](https://github.com/scipy/scipy)** | [#26868](https://github.com/scipy/scipy/pull/26868) | `stats` (`stats.pmean`) | Prevent intermediate overflow/underflow by factoring out extrema scale factor | `IN REVIEW` 🚀 |
-| **[`scipy/scipy`](https://github.com/scipy/scipy)** | [#26674](https://github.com/scipy/scipy/pull/26674) | `ndimage` C Macro (`NI_FILTER_GOTO`) | Fixed offset calculation that caused out-of-bounds filter reads | `MERGED` ✅ |
-| **[`scipy/scipy`](https://github.com/scipy/scipy)** | [#26540](https://github.com/scipy/scipy/pull/26540) | `spatial.distance` (`mahalanobis`) | Added matrix shape checks to prevent C buffer over-reads | `MERGED` ✅ |
-| **[`statsmodels`](https://github.com/statsmodels/statsmodels)** | [#10704](https://github.com/statsmodels/statsmodels/pull/10704) | `stats.gof` (`powerdiscrepancy`) | Used `scipy.special.xlogy` to prevent zero counts producing `NaN` | `MERGED` ✅ |
-| **[`mwaskom/seaborn`](https://github.com/mwaskom/seaborn)** | [#4040](https://github.com/mwaskom/seaborn/pull/4040) | `_base` (`comp_data`) | Fixed phantom point plotting caused by duplicate index alignment | `IN REVIEW` 🚀 |
+| [`scipy/scipy`](https://github.com/scipy/scipy) | [#26674](https://github.com/scipy/scipy/pull/26674) | `ndimage` (C macro) | Fixed an offset calculation in `NI_FILTER_GOTO` causing out-of-bounds reads | `merged` |
+| [`scipy/scipy`](https://github.com/scipy/scipy) | [#26540](https://github.com/scipy/scipy/pull/26540) | `spatial.distance` | Added matrix shape validation in `mahalanobis` to prevent buffer over-reads | `merged` |
+| [`statsmodels/statsmodels`](https://github.com/statsmodels/statsmodels) | [#10704](https://github.com/statsmodels/statsmodels/pull/10704) | `stats.gof` | Used `scipy.special.xlogy` in `powerdiscrepancy` to handle zero counts cleanly | `merged` |
+| [`matplotlib/matplotlib`](https://github.com/matplotlib/matplotlib) | [#32900](https://github.com/matplotlib/matplotlib/pull/32900) | `scale` / `ticker` | Clamped logit autoscale limits below `1.0` via `nextafter` to avoid `OverflowError` | `in review` |
+| [`scipy/scipy`](https://github.com/scipy/scipy) | [#26868](https://github.com/scipy/scipy/pull/26868) | `stats` | Factored out extrema scale factor in `stats.pmean` to prevent overflow/underflow | `in review` |
+| [`mwaskom/seaborn`](https://github.com/mwaskom/seaborn) | [#4040](https://github.com/mwaskom/seaborn/pull/4040) | `_base` | Fixed duplicate-index alignment producing phantom points in `comp_data` | `in review` |
+
+<details>
+<summary>Earlier exploratory PRs</summary>
+
+| Repository | PR | Area | Summary | Status |
+| :--- | :---: | :--- | :--- | :---: |
+| [`arviz-devs/preliz`](https://github.com/arviz-devs/preliz) | [#742](https://github.com/arviz-devs/preliz/pull/742) | `distributions` | Explored PD-preserving `cov` and `tau` sliders in `MvNormal.plot_interactive` | `closed` |
+
+</details>
 
 ---
 
-### Projects
+### Selected Projects
 
-Projects I've built to explore backend development, ML concepts, and practical software engineering:
-
-| Project | Technologies | What it does |
+| Project | Stack | Description |
 | :--- | :--- | :--- |
-| **[ProofGraph](https://github.com/gr-0x076/proofgraph)** | Python · Playwright · NetworkX | Checks if web sources cited by LLMs actually contain the claimed facts. |
-| **[IncidentLens](https://github.com/gr-0x076/incidentlens)** | Python · FastAPI · Hindsight · Groq | Explores using agent memory to recall past post-mortems for incident triage. |
-| **[Pulse Incident Engine](https://github.com/gr-0x076/pulse-incident-engine)** | Node.js · Express · React · Socket.IO | A real-time incident dashboard with state transitions and alert deduplication. |
-| **[ContextMesh](https://github.com/gr-0x076/multimodal_rag)** | Python · ChromaDB · Groq | A multimodal RAG project for retrieving evidence across video, audio, PDFs, and images. |
-| **[Cassava Leaf Disease](https://github.com/gr-0x076/cassava-leaf-disease)** | Python · PyTorch · ConvNeXt-Tiny | End-to-end vision pipeline (21.4K images); **0.8875 Kaggle Private LB** (0.8855 Public; 89.5% local w/ 4× TTA) via progressive resizing, label smoothing & `bf16` AMP. |
+| **[Cassava Leaf Disease](https://github.com/gr-0x076/cassava-leaf-disease)** | Python · PyTorch · ConvNeXt-Tiny | End-to-end training & offline Kaggle inference on 21.4K field images (0.8875 private / 0.8855 public LB; 89.5% local with 4× TTA). |
+| **[ContextMesh](https://github.com/gr-0x076/multimodal_rag)** | Python · ChromaDB · Groq | Multimodal RAG pipeline indexing video, audio, PDFs, and images with cross-modal evidence links. |
+| **[ProofGraph](https://github.com/gr-0x076/proofgraph)** | Python · Playwright · NetworkX | Checks whether web sources cited by LLMs actually support the claimed facts. |
+| **[IncidentLens](https://github.com/gr-0x076/incidentlens)** | Python · FastAPI · Hindsight · Groq | Explores agent memory for recalling past post-mortems during incident triage. |
+| **[Pulse Incident Engine](https://github.com/gr-0x076/pulse-incident-engine)** | Node.js · Express · React · Socket.IO | Real-time incident dashboard with state transitions and alert deduplication. |
+
+<details>
+<summary>Learning exercises & earlier projects</summary>
+
+- **[Machine-Learning-Algorithms-from-Scratch](https://github.com/gr-0x076/Machine-Learning-Algorithms-from-Scratch)** — NumPy implementations of linear, Ridge, and Lasso coordinate descent regression.
+- **[Intent-Based-Recommendation-System](https://github.com/gr-0x076/Intent-Based-Recommendation-System)** — Work-in-progress PyTorch session recommender.
+- **[gr-0x076-codecrafters-shell-java](https://github.com/gr-0x076/gr-0x076-codecrafters-shell-java)** — Small POSIX shell built in Java (built-ins, `PATH`, quoting, redirection).
+- **[sms-spam-classifier](https://github.com/gr-0x076/sms-spam-classifier)** & **[titanic-kaggle](https://github.com/gr-0x076/titanic-kaggle)** — Early Python & ML first steps.
+
+</details>
 
 ---
 
-### About Me
+### Now
 
-```bash
-❯ whoami
-Mohith GR · CS undergrad @ SST & BS Data Science @ IIT Madras
-
-❯ what I'm doing
-Learning C/Python internals, exploring open source, and learning by building
-
-❯ notes & logs
-https://github.com/gr-0x076/work-journal
+```text
+learning   →  evaluation harnesses, retrieval, PyTorch, and core DSA/SQL
+reading    →  open-source numerical Python codebases & maintainer reviews
+stack      →  Python · PyTorch · scikit-learn · SQL · FastAPI · Java · C · Linux
+notes      →  github.com/gr-0x076/work-journal
 ```
+
+<sub>Always happy to learn from feedback, bug reports, or code reviews.</sub>
