@@ -41,7 +41,8 @@ A few fixes and investigations I've worked on with maintainers (notes and writeu
 | Project | Stack | Description |
 | :--- | :--- | :--- |
 | **[Cassava Leaf Disease](https://github.com/gr-0x076/cassava-leaf-disease)** | Python · PyTorch · ConvNeXt-Tiny | End-to-end training & offline Kaggle inference on 21.4K field images (0.8875 private / 0.8855 public LB; 89.5% local with 4× TTA). |
-| **[ContextMesh](https://github.com/gr-0x076/multimodal_rag)** | Python · ChromaDB · Groq | Multimodal RAG pipeline indexing video, audio, PDFs, and images with cross-modal evidence links. |
+| **[Enterprise Assistant](https://github.com/gr-0x076/enterprise-assistant)** | Python · BM25 · MiniLM · Groq · Streamlit | Grounded policy Q&A over a 62-page handbook using hybrid RRF retrieval, `[p. X]` citation checks, cosine abstention, and offline eval. |
+| **[ContextMesh](https://github.com/gr-0x076/multimodal_rag)** | Python · PyMuPDF · Whisper · OpenCV · Groq | Multimodal RAG prototype indexing video, audio, PDFs, and images with cross-modal evidence links. |
 | **[ProofGraph](https://github.com/gr-0x076/proofgraph)** | Python · Playwright · NetworkX | Checks whether web sources cited by LLMs actually support the claimed facts. |
 | **[IncidentLens](https://github.com/gr-0x076/incidentlens)** | Python · FastAPI · Hindsight · Groq | Explores agent memory for recalling past post-mortems during incident triage. |
 | **[Pulse Incident Engine](https://github.com/gr-0x076/pulse-incident-engine)** | Node.js · Express · React · Socket.IO | Real-time incident dashboard with state transitions and alert deduplication. |
