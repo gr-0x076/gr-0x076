@@ -53,7 +53,7 @@ Focused on finished, verifiable builds across ML, retrieval, backend systems, an
 
 ```text
 focus      →  SciPy/stats OSS, two-stage session recommender (LightGBM + ItemCF), daily DSA & SQL
-stack      →  Python · PyTorch · scikit-learn · SQL · Java · Node.js · React · C · Linux
+stack      →  Python · PyTorch · scikit-learn · SQL · Java · Node.js · React · Linux
 portfolio  →  https://gr-0x076.github.io/portfolio/
 resume     →  https://gr-0x076.github.io/portfolio/Mohith_GR_Resume.pdf
 notes      →  https://github.com/gr-0x076/work-journal
