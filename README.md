@@ -32,6 +32,7 @@ Focused on finished, verifiable builds across ML, retrieval, backend systems, an
 | **[Cassava Leaf Disease](https://github.com/gr-0x076/cassava-leaf-disease)** | PyTorch · ConvNeXt-Tiny · `bf16` AMP | **0.8875 private / 0.8855 public LB** on Kaggle (21.4K images); 89.50% local w/ 4× TTA, up from 0.56 V1 after SHA-256 checkpoint & loss audit. |
 | **[Enterprise Assistant](https://github.com/gr-0x076/enterprise-assistant)** | Python · BM25 · MiniLM · Groq · Streamlit | Grounded Q&A over a 62-page handbook: **Recall@5 0.364, MRR@5 0.245** (Hybrid RRF ties BM25), **5/5** unanswerable abstained (`0.40` cutoff, `n=16`), citation checks, `8` tests. |
 | **[Pulse Incident Engine](https://github.com/gr-0x076/pulse-incident-engine)** · [live](https://pulse-incident-engine.vercel.app) | Node.js · Express · React · Socket.IO | Deployed real-time incident command center with a 7-state guarded finite state machine, SHA-256 alert deduplication, and 4-tier RBAC. |
+| **[Examination Management Portal](https://github.com/gr-0x076/work-journal/blob/main/projects/exam-management-portal.md)** *(case study; private repo)* | Python · Flask · SQLAlchemy · SQLite | Solo 4,945-LOC full-stack app: **43 routes** across 4 blueprints, **10 ORM models**, 3-role RBAC with approval/deactivation gating, and OpenAPI 3.0.3 spec. |
 | **[Custom POSIX Shell](https://github.com/gr-0x076/gr-0x076-codecrafters-shell-java)** | Java 17 | 934-LOC Unix shell (69 commits): built-ins, multi-stage pipelines, stdout/stderr redirections, background job reaping, and LCP tab completion. |
 
 <details>
