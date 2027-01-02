@@ -30,19 +30,19 @@ Focused on finished, verifiable builds across ML, retrieval, backend systems, an
 | Project | Stack | Key Result / Proof |
 | :--- | :--- | :--- |
 | **[Cassava Leaf Disease](https://github.com/gr-0x076/cassava-leaf-disease)** | PyTorch · ConvNeXt-Tiny · `bf16` AMP | **0.8875 private / 0.8855 public LB** on Kaggle (21.4K images); 89.50% local w/ 4× TTA, up from 0.56 V1 after SHA-256 checkpoint & loss audit. |
-| **[Enterprise Assistant](https://github.com/gr-0x076/enterprise-assistant)** | Python · BM25 · MiniLM · Groq · Streamlit | Grounded Q&A over a 62-page handbook: **Recall@5 0.364, MRR@5 0.245** (Hybrid RRF ties BM25), **5/5** unanswerable abstained (`0.40` cutoff, `n=16`), citation checks, `8` tests. |
-| **[Pulse Incident Engine](https://github.com/gr-0x076/pulse-incident-engine)** · [live](https://pulse-incident-engine.vercel.app) | Node.js · Express · React · Socket.IO | Deployed real-time incident command center with a 7-state guarded finite state machine, SHA-256 alert deduplication, and 4-tier RBAC. |
-| **[Examination Management Portal](https://github.com/gr-0x076/work-journal/blob/main/projects/exam-management-portal.md)** *(case study; private repo)* | Python · Flask · SQLAlchemy · SQLite | Solo 4,945-LOC full-stack app: **43 routes** across 4 blueprints, **10 ORM models**, 3-role RBAC with approval/deactivation gating, and OpenAPI 3.0.3 spec. |
-| **[Custom POSIX Shell](https://github.com/gr-0x076/gr-0x076-codecrafters-shell-java)** | Java 17 | 934-LOC Unix shell (69 commits): built-ins, multi-stage pipelines, stdout/stderr redirections, background job reaping, and LCP tab completion. |
+| **[ContextMesh](https://github.com/gr-0x076/multimodal_rag)** | Python · `faster-whisper` · OpenCV · BM25 + MiniLM · SigLIP · Groq | Multimodal RAG over video, audio, PDFs & diagrams (**28 commits**, `50` test functions): **0.950 R@5** (29-node dev set), SigLIP visual R@5 `0.50 → 1.00` (fixture), **10/10** unanswerable recall (live Layer-2, `0/4` false abstentions), fail-closed claim verifier (`66`-case author-curated eval). |
+| **[Examination Management Portal](https://github.com/gr-0x076/work-journal/blob/main/projects/exam-management-portal.md)** *(case study; private repo)* | Python · Flask · SQLAlchemy · SQLite | Solo 4,945-LOC full-stack app: **43 routes** across 4 blueprints, **10 ORM models**, 3-role RBAC with approval/deactivation gating, OpenAPI 3.0.3 spec, and server-side booking/rubric invariants. |
+| **[Custom POSIX Shell](https://github.com/gr-0x076/gr-0x076-codecrafters-shell-java)** | Java 17 | 934-LOC Unix shell (**69 commits**): built-ins, multi-stage pipelines, stdout/stderr redirections, background job reaping, and LCP tab completion. |
+| **[Pulse Incident Engine](https://github.com/gr-0x076/pulse-incident-engine)** · [live](https://pulse-incident-engine.vercel.app) | Node.js · Express · React · Socket.IO | Deployed real-time incident command center (**33 commits**): 7-state guarded finite state machine, SHA-256 alert deduplication, and 4-tier RBAC. |
 
 <details>
 <summary>More projects & early work</summary>
 
-- **[ContextMesh](https://github.com/gr-0x076/multimodal_rag)** — Multimodal RAG over video keyframes, Whisper speech windows, PDFs, and diagrams (BM25 + MiniLM RRF, optional SigLIP recovering mangled diagram OCR `0.50 → 1.00` visual R@5 on a 9-node starter fixture; `19` tests).
-- **[Intent-Based-Recommendation-System](https://github.com/gr-0x076/Intent-Based-Recommendation-System)** — Session recommender on Coveo SIGIR eCom 2021 (`ItemCF 0.1440 MRR@20` vs `GRU4Rec 0.1161` on `N=24,968`; upgrading to two-stage retrieval + LightGBM ranker).
-- **[ProofGraph](https://github.com/gr-0x076/proofgraph)** — Hackathon prototype auditing whether web URLs cited by LLMs support claimed facts.
-- **[IncidentLens](https://github.com/gr-0x076/incidentlens)** — Hackathon prototype exploring agent memory over past SRE post-mortems.
-- **[Machine-Learning-Algorithms-from-Scratch](https://github.com/gr-0x076/Machine-Learning-Algorithms-from-Scratch)** — NumPy implementations of linear, Ridge, and Lasso coordinate descent regression.
+- **[Intent-Based-Recommendation-System](https://github.com/gr-0x076/Intent-Based-Recommendation-System)** *(in progress, Phases 0–2)* — Session recommender on Coveo SIGIR eCom 2021 (36M+ events, `<300MB` RAM sampler; `ItemCF 0.1440 MRR@20` vs `GRU4Rec 0.1161` on `N=24,968`).
+- **[Enterprise Assistant](https://github.com/gr-0x076/enterprise-assistant)** *(minimal single-PDF baseline)* — Hybrid BM25 + MiniLM RRF over a 62-page handbook: `Recall@5 0.364, MRR@5 0.245` (ties BM25), `5/5` unanswerable abstained (`0.40` cutoff, `n=16`), citation checks, `8` tests.
+- **[Machine-Learning-Algorithms-from-Scratch](https://github.com/gr-0x076/Machine-Learning-Algorithms-from-Scratch)** — NumPy implementations of linear, Ridge, and Lasso regression.
+- **[ProofGraph](https://github.com/gr-0x076/proofgraph)** *(hackathon prototype)* — Audits whether web URLs cited by LLMs support claimed facts.
+- **[IncidentLens](https://github.com/gr-0x076/incidentlens)** *(hackathon prototype)* — Explores agent memory over past SRE post-mortems.
 - **[sms-spam-classifier](https://github.com/gr-0x076/sms-spam-classifier)** & **[titanic-kaggle](https://github.com/gr-0x076/titanic-kaggle)** — Early Python & ML first steps.
 
 </details>
